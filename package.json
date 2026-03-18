@@ -1,0 +1,21 @@
+{
+  "name": "runbot-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for RunBot - AI Agent Rental Platform",
+  "main": "index.js",
+  "bin": {
+    "runbot": "./index.js"
+  },
+  "keywords": ["runbot", "ai", "agents", "cli", "solana", "openclaw"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yesyesyesyep/runbot"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.0",
+    "inquirer": "^9.0.0"
+  }
+}
